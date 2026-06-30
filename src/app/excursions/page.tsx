@@ -5,18 +5,28 @@ import { JsonLd } from "@/components/JsonLd";
 import { NeedHelpCTA } from "@/components/NeedHelpCTA";
 import { PageHero } from "@/components/PageHero";
 import { excursions } from "@/lib/excursions";
+import { siteImages } from "@/lib/images";
 import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
-import { pageMetadata } from "@/lib/site";
+import { absoluteUrl, pageMetadata } from "@/lib/site";
 import Link from "next/link";
 
 const path = "/excursions";
+const { cruisePort } = siteImages;
 
-export const metadata: Metadata = pageMetadata({
+const excursionsMeta = pageMetadata({
   title: "Compare Sydney Nova Scotia Shore Excursions — Cruise Decision Guide",
   description:
     "Compare shore excursions from Sydney, Nova Scotia, Canada — Cabot Trail vs Louisbourg, Baddeck, private and shared Cape Breton tours. Independent cruise passenger guide, not Sydney, Australia.",
   path,
 });
+
+export const metadata: Metadata = {
+  ...excursionsMeta,
+  openGraph: {
+    ...excursionsMeta.openGraph,
+    images: [{ url: absoluteUrl(cruisePort.src), alt: cruisePort.alt }],
+  },
+};
 
 export default function ExcursionsPage() {
   return (
@@ -42,6 +52,8 @@ export default function ExcursionsPage() {
           eyebrow="Cruise decision guide · Sydney, Nova Scotia, Canada"
           title="Compare Sydney Nova Scotia shore excursions"
           subtitle="Match your port hours and interests before you book — each guide below covers return-to-ship timing, who it suits, and how it compares. Cape Breton Island, Canada — not Sydney, Australia."
+          imageSrc={cruisePort.src}
+          imageAlt={cruisePort.alt}
         />
 
         <div className="mt-10 rounded-xl border border-amber-200 bg-amber-50 p-6">

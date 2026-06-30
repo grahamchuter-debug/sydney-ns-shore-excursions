@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { FAQSection } from "@/components/FAQSection";
 import { FeaturedExcursionCard } from "@/components/FeaturedExcursionCard";
@@ -12,11 +13,13 @@ import {
   featuredExcursions,
   homeFaqs,
 } from "@/lib/navigation";
+import { siteImages } from "@/lib/images";
 import { faqSchema, travelAgencySchema, webPageSchema } from "@/lib/schema";
 import { suppliers } from "@/lib/suppliers";
-import { pageMetadata } from "@/lib/site";
+import { absoluteUrl, pageMetadata } from "@/lib/site";
 
 const path = "/";
+const { homeHero } = siteImages;
 
 const homeMeta = pageMetadata({
   title: "Sydney Nova Scotia Shore Excursions — Cape Breton Cruise Decision Guide",
@@ -25,7 +28,13 @@ const homeMeta = pageMetadata({
   path,
 });
 
-export const metadata: Metadata = homeMeta;
+export const metadata: Metadata = {
+  ...homeMeta,
+  openGraph: {
+    ...homeMeta.openGraph,
+    images: [{ url: absoluteUrl(homeHero.src), alt: homeHero.alt }],
+  },
+};
 
 export default function HomePage() {
   return (
@@ -43,10 +52,10 @@ export default function HomePage() {
       />
       <div>
         <section className="relative overflow-hidden bg-slate-900 text-white">
-          <div className="mx-auto max-w-6xl px-4 py-16 md:py-24">
-            <div className="relative max-w-3xl">
+          <div className="mx-auto grid max-w-6xl lg:grid-cols-2 lg:min-h-[32rem]">
+            <div className="relative flex flex-col justify-center px-4 py-14 md:py-20 lg:py-24">
               <div
-                className="pointer-events-none absolute -inset-8 bg-gradient-to-br from-blue-950/50 via-transparent to-amber-900/30 rounded-3xl"
+                className="pointer-events-none absolute inset-0 bg-gradient-to-br from-slate-900 via-blue-950/90 to-slate-900 lg:to-transparent"
                 aria-hidden
               />
               <div className="relative">
@@ -56,12 +65,12 @@ export default function HomePage() {
                 <h1 className="mt-4 text-4xl font-bold tracking-tight md:text-5xl">
                   Sydney Nova Scotia Shore Excursions — Cape Breton Cruise Guide
                 </h1>
-                <p className="mt-6 max-w-2xl text-lg text-slate-200 leading-relaxed">
+                <p className="mt-6 max-w-xl text-lg text-slate-200 leading-relaxed">
                   Your independent decision guide for choosing the right shore
                   excursion from the Port of Sydney, Nova Scotia, Canada — Cabot
                   Trail highland scenery, Fortress of Louisbourg history, Baddeck
                   and the Alexander Graham Bell Museum, and local Cape Breton tours
-                  timed around cruise ship schedules. Not Sydney, Australia.
+                  timed around cruise ship schedules.
                 </p>
                 <div className="mt-8 flex flex-wrap gap-4">
                   <Link
@@ -78,6 +87,21 @@ export default function HomePage() {
                   </Link>
                 </div>
               </div>
+            </div>
+
+            <div className="relative min-h-[18rem] sm:min-h-[22rem] lg:min-h-full lg:order-last">
+              <Image
+                src={homeHero.src}
+                alt={homeHero.alt}
+                fill
+                priority
+                className="object-cover object-center"
+                sizes="(max-width: 1024px) 100vw, 50vw"
+              />
+              <div
+                className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent lg:bg-gradient-to-l lg:from-slate-900/90 lg:via-slate-900/25 lg:to-transparent"
+                aria-hidden
+              />
             </div>
           </div>
         </section>

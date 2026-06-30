@@ -11,6 +11,7 @@ import { PageHero } from "@/components/PageHero";
 import { ReturnToShipBlock } from "@/components/ReturnToShipBlock";
 import { SupplierCard } from "@/components/SupplierCard";
 import { getExcursion } from "@/lib/excursions";
+import { siteImages } from "@/lib/images";
 import { suppliers } from "@/lib/suppliers";
 
 const cabotDiscovery = suppliers.find((s) => s.id === "cabot-discovery")!;
@@ -51,6 +52,8 @@ export function CabotTrailPageContent() {
         eyebrow="Flagship excursion · Sydney, Nova Scotia"
         title="Cabot Trail Shore Excursion from Sydney Nova Scotia"
         subtitle={excursion.summary}
+        imageSrc={siteImages.cabotTrail.src}
+        imageAlt={siteImages.cabotTrail.alt}
       />
 
       <div className="mt-10 grid gap-8 lg:grid-cols-3">

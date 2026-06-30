@@ -8,6 +8,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { NeedHelpCTA } from "@/components/NeedHelpCTA";
 import { PageHero } from "@/components/PageHero";
 import { breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
+import { siteImages } from "@/lib/images";
 import { pageMetadata } from "@/lib/site";
 
 const path = "/cabot-trail-vs-louisbourg";
@@ -118,6 +119,8 @@ export default function CabotVsLouisbourgPage() {
           eyebrow="Decision guide · Sydney, Nova Scotia"
           title="Cabot Trail vs Fortress of Louisbourg — Sydney Nova Scotia Cruise Port"
           subtitle="You usually cannot do both on one call from Sydney, Nova Scotia, Canada. Use this comparison to pick the shore excursion that matches your interests and port hours on Cape Breton Island — not Sydney, Australia."
+          imageSrc={siteImages.cabotTrail.src}
+          imageAlt={siteImages.cabotTrail.alt}
         />
 
         <div className="mt-10 space-y-10">

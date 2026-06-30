@@ -41,6 +41,9 @@ export const excursions: Excursion[] = [
     path: "/cabot-trail-shore-excursion",
     title: "Cabot Trail Shore Excursion from Sydney Nova Scotia",
     shortTitle: "Cabot Trail",
+    heroImage: "/images/cabot-trail-hero.jpg",
+    heroImageAlt:
+      "Cabot Trail coastal scenery in Cape Breton Highlands National Park, Nova Scotia, Canada",
     summary:
       "Highland lookouts, coastal cliffs, and Cape Breton National Park scenery on a cruise-timed loop from the Port of Sydney, Nova Scotia — the essential Cape Breton day for scenery seekers.",
     duration: "Varies with ship schedule (often most of the port day)",
@@ -108,6 +111,9 @@ export const excursions: Excursion[] = [
     path: "/fortress-of-louisbourg-shore-excursion",
     title: "Fortress of Louisbourg Shore Excursion from Sydney Nova Scotia",
     shortTitle: "Fortress of Louisbourg",
+    heroImage: "/images/louisbourg-hero.jpg",
+    heroImageAlt:
+      "Fortress of Louisbourg National Historic Site near Sydney, Nova Scotia, Canada",
     summary:
       "Step into reconstructed 18th-century New France at one of North America's largest living-history sites — the history-focused alternative to a Cabot Trail scenery day.",
     duration: "Approximately 6 hours on typical operator listings",
@@ -175,6 +181,9 @@ export const excursions: Excursion[] = [
     path: "/baddeck-alexander-graham-bell-museum",
     title: "Baddeck & Alexander Graham Bell Museum Shore Excursion from Sydney Nova Scotia",
     shortTitle: "Baddeck & Bell Museum",
+    heroImage: "/images/baddeck-hero.jpg",
+    heroImageAlt:
+      "Baddeck village on the Bras d'Or Lakes, Cape Breton Island, Nova Scotia",
     summary:
       "Bras d'Or Lakes scenery, Gaelic heritage, and the Alexander Graham Bell National Historic Site — a cultural, scenic day with a more relaxed pace than a full Cabot Trail drive.",
     duration: "Approximately 5–6 hours on typical operator listings",

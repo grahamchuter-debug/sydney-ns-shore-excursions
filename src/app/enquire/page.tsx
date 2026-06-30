@@ -4,6 +4,7 @@ import { EnquiryForm } from "@/components/EnquiryForm";
 import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
 import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
+import { siteImages } from "@/lib/images";
 import { pageMetadata } from "@/lib/site";
 
 const path = "/enquire";
@@ -39,6 +40,8 @@ export default function EnquirePage() {
           eyebrow="Enquiry only · no live checkout"
           title="Enquire about Sydney Nova Scotia shore excursions"
           subtitle="Tell us your ship schedule and interests — we help you choose the right Cape Breton excursion from Sydney, Nova Scotia, Canada. We do not operate tours directly."
+          imageSrc={siteImages.cruisePort.src}
+          imageAlt={siteImages.cruisePort.alt}
         />
         <div className="mx-auto mt-10 max-w-2xl">
           <p className="mb-6 text-sm text-slate-600">

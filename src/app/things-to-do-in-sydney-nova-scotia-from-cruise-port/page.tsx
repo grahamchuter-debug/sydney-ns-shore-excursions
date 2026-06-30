@@ -8,6 +8,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { NeedHelpCTA } from "@/components/NeedHelpCTA";
 import { PageHero } from "@/components/PageHero";
 import { breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
+import { siteImages } from "@/lib/images";
 import { pageMetadata } from "@/lib/site";
 
 const path = "/things-to-do-in-sydney-nova-scotia-from-cruise-port";
@@ -65,6 +66,8 @@ export default function ThingsToDoPage() {
           eyebrow="Port day ideas · Sydney, Nova Scotia"
           title="Things to do in Sydney, Nova Scotia from the cruise port"
           subtitle="Walkable waterfront options for short calls and low-mobility days on Cape Breton Island, Canada — plus when to book an excursion instead. Not Sydney, Australia."
+          imageSrc={siteImages.homeHero.src}
+          imageAlt={siteImages.homeHero.alt}
         />
 
         <div className="mt-10 space-y-10">

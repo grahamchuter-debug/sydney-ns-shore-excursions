@@ -9,6 +9,7 @@ import { NeedHelpCTA } from "@/components/NeedHelpCTA";
 import { PageHero } from "@/components/PageHero";
 import { SupplierCard } from "@/components/SupplierCard";
 import { breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
+import { siteImages } from "@/lib/images";
 import { suppliers } from "@/lib/suppliers";
 import { pageMetadata } from "@/lib/site";
 
@@ -67,6 +68,8 @@ export default function SharedToursPage() {
           eyebrow="Small-group touring · Sydney, Nova Scotia"
           title="Shared small group shore tours from Sydney, Nova Scotia, Canada"
           subtitle="When shared van tours make sense from the Cape Breton cruise port — local guides, fellow passengers, and ship-schedule-aware departures. Not Sydney, Australia."
+          imageSrc={siteImages.cabotTrail.src}
+          imageAlt={siteImages.cabotTrail.alt}
         />
 
         <div className="mt-10 space-y-10">

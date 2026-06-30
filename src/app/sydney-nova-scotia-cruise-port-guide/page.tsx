@@ -9,10 +9,12 @@ import { JsonLd } from "@/components/JsonLd";
 import { NeedHelpCTA } from "@/components/NeedHelpCTA";
 import { PageHero } from "@/components/PageHero";
 import { ReturnToShipBlock } from "@/components/ReturnToShipBlock";
+import { siteImages } from "@/lib/images";
 import { breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
-import { pageMetadata } from "@/lib/site";
+import { absoluteUrl, pageMetadata } from "@/lib/site";
 
 const path = "/sydney-nova-scotia-cruise-port-guide";
+const { cruisePort } = siteImages;
 
 const faqs = [
   {
@@ -37,12 +39,23 @@ const faqs = [
   },
 ];
 
-export const metadata: Metadata = pageMetadata({
-  title: "Sydney Nova Scotia Cruise Port Guide — Cape Breton, Canada",
-  description:
-    "Complete guide to the Sydney, Nova Scotia, Canada cruise port — Joan Harriss Cruise Pavilion, Main Dock and Liberty Pier, walkable areas, excursion timing, and Cape Breton shore tour planning. Not Sydney, Australia.",
-  path,
-});
+export const metadata: Metadata = {
+  ...pageMetadata({
+    title: "Sydney Nova Scotia Cruise Port Guide — Cape Breton, Canada",
+    description:
+      "Complete guide to the Sydney, Nova Scotia, Canada cruise port — Joan Harriss Cruise Pavilion, Main Dock and Liberty Pier, walkable areas, excursion timing, and Cape Breton shore tour planning. Not Sydney, Australia.",
+    path,
+  }),
+  openGraph: {
+    ...pageMetadata({
+      title: "Sydney Nova Scotia Cruise Port Guide — Cape Breton, Canada",
+      description:
+        "Complete guide to the Sydney, Nova Scotia, Canada cruise port — Joan Harriss Cruise Pavilion, Main Dock and Liberty Pier, walkable areas, excursion timing, and Cape Breton shore tour planning. Not Sydney, Australia.",
+      path,
+    }).openGraph,
+    images: [{ url: absoluteUrl(cruisePort.src), alt: cruisePort.alt }],
+  },
+};
 
 export default function PortGuidePage() {
   return (
@@ -72,6 +85,8 @@ export default function PortGuidePage() {
           eyebrow="Port guide · Cape Breton Island, Canada"
           title="Sydney Nova Scotia cruise port guide — Cape Breton, Canada"
           subtitle="Where ships dock, what is walkable from the Joan Harriss Cruise Pavilion, and how to plan shore excursions on Cape Breton — not Sydney, Australia."
+          imageSrc={cruisePort.src}
+          imageAlt={cruisePort.alt}
         />
 
         <div className="mt-10 space-y-10">

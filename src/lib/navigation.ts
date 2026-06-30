@@ -1,3 +1,5 @@
+import type { SiteImageKey } from "@/lib/images";
+
 export type NavItem = { label: string; href: string };
 
 export const mainNav: NavItem[] = [
@@ -48,6 +50,7 @@ export type FeaturedCard = {
   href: string;
   summary: string;
   badge?: string;
+  imageKey?: SiteImageKey;
 };
 
 export const featuredExcursions: FeaturedCard[] = [
@@ -57,36 +60,42 @@ export const featuredExcursions: FeaturedCard[] = [
     summary:
       "Cape Breton Highlands scenery from Sydney, Nova Scotia — the signature cruise day for first-time visitors to the island.",
     badge: "Most popular",
+    imageKey: "cabotTrail",
   },
   {
     title: "Fortress of Louisbourg",
     href: "/fortress-of-louisbourg-shore-excursion",
     summary:
       "Living-history 18th-century fortress — the strongest history-focused alternative to a Cabot Trail drive day.",
+    imageKey: "louisbourg",
   },
   {
     title: "Baddeck & Alexander Graham Bell Museum",
     href: "/baddeck-alexander-graham-bell-museum",
     summary:
       "Bras d'Or Lakes culture, Gaelic heritage, and a more relaxed pace than a full highlands loop.",
+    imageKey: "baddeck",
   },
   {
     title: "Sydney Nova Scotia Walking & Port Guide",
     href: "/things-to-do-in-sydney-nova-scotia-from-cruise-port",
     summary:
       "Big Fiddle, waterfront, and walkable town options for short port calls or low-mobility days.",
+    imageKey: "homeHero",
   },
   {
     title: "Private Cape Breton Tours",
     href: "/private-shore-excursions",
     summary:
       "Custom pacing for families, small groups, and passengers who want to avoid large coaches.",
+    imageKey: "cruisePort",
   },
   {
     title: "Shared Small Group Tours",
     href: "/shared-small-group-tours",
     summary:
       "Value-focused van tours with local guides and fellow cruise passengers — when minimums are met.",
+    imageKey: "cabotTrail",
   },
 ];
 

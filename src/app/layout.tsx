@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { JsonLd } from "@/components/JsonLd";
+import { siteImages } from "@/lib/images";
 import { travelAgencySchema } from "@/lib/schema";
-import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
+import { absoluteUrl, SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import "./globals.css";
@@ -21,11 +22,18 @@ export const metadata: Metadata = {
     title: "Sydney Nova Scotia Shore Excursions — Cape Breton, Canada",
     description: SITE_DESCRIPTION,
     url: SITE_URL,
+    images: [
+      {
+        url: absoluteUrl(siteImages.homeHero.src),
+        alt: siteImages.homeHero.alt,
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Sydney Nova Scotia Shore Excursions — Cape Breton, Canada",
     description: SITE_DESCRIPTION,
+    images: [absoluteUrl(siteImages.homeHero.src)],
   },
 };
 

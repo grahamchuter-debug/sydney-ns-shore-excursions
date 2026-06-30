@@ -9,6 +9,7 @@ import { NeedHelpCTA } from "@/components/NeedHelpCTA";
 import { PageHero } from "@/components/PageHero";
 import { SupplierCard } from "@/components/SupplierCard";
 import { breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
+import { siteImages } from "@/lib/images";
 import { suppliers } from "@/lib/suppliers";
 import { pageMetadata } from "@/lib/site";
 
@@ -71,6 +72,8 @@ export default function PrivateExcursionsPage() {
           eyebrow="Private touring · Sydney, Nova Scotia"
           title="Private shore excursions from Sydney, Nova Scotia, Canada"
           subtitle="Decision guide for families, small groups, and passengers who want custom pacing on Cape Breton — timed around your cruise ship schedule. Not Sydney, Australia."
+          imageSrc={siteImages.cruisePort.src}
+          imageAlt={siteImages.cruisePort.alt}
         />
 
         <div className="mt-10 space-y-10">

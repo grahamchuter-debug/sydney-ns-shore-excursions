@@ -8,6 +8,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { NeedHelpCTA } from "@/components/NeedHelpCTA";
 import { PageHero } from "@/components/PageHero";
 import { homeFaqs } from "@/lib/navigation";
+import { siteImages } from "@/lib/images";
 import { breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/site";
 
@@ -65,6 +66,8 @@ export default function FAQPage() {
           eyebrow="Common questions · Sydney, Nova Scotia, Canada"
           title="Sydney Nova Scotia shore excursions FAQ — Cape Breton, Canada"
           subtitle="Port logistics, Cabot Trail vs Louisbourg, meeting points, and return-to-ship planning for cruise passengers in Sydney, Nova Scotia, Canada — not Sydney, Australia."
+          imageSrc={siteImages.homeHero.src}
+          imageAlt={siteImages.homeHero.alt}
         />
 
         <div className="mt-10 space-y-10">
