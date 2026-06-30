@@ -1,5 +1,5 @@
 {
-  "name": "halifax-shore-excursions",
+  "name": "sydney-ns-shore-excursions",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -7,9 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "qa:legacy-names": "node scripts/qa-legacy-names.mjs",
     "deploy": "npm run build && wrangler deploy",
-    "pages:deploy": "npm run build && wrangler pages deploy out --project-name=halifax-shore-excursions"
+    "pages:deploy": "npm run build && wrangler pages deploy out --project-name=sydney-ns-shore-excursions"
   },
   "dependencies": {
     "next": "16.2.9",

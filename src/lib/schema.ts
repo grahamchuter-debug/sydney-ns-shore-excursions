@@ -1,4 +1,4 @@
-import { absoluteUrl } from "./site";
+import { GEO_DISAMBIGUATION, GEO_LABEL, SITE_NAME, absoluteUrl } from "./site";
 
 export type BreadcrumbItem = { name: string; href?: string };
 
@@ -30,18 +30,31 @@ export function faqSchema(faqs: { question: string; answer: string }[]) {
   };
 }
 
-export function organizationSchema() {
+export function travelAgencySchema() {
   return {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    name: "Halifax Shore Excursions",
+    "@type": ["TravelAgency", "LocalBusiness"],
+    name: SITE_NAME,
     url: absoluteUrl("/"),
     description:
-      "Independent shore excursion planning and enquiries for cruise passengers in Halifax, Nova Scotia.",
+      "Independent cruise excursion decision guide for passengers visiting Sydney, Nova Scotia, Canada — Cape Breton Island. Not Sydney, Australia.",
+    disambiguatingDescription: GEO_DISAMBIGUATION,
     areaServed: {
       "@type": "Place",
-      name: "Halifax, Nova Scotia",
+      name: GEO_LABEL,
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Sydney",
+        addressRegion: "NS",
+        addressCountry: "CA",
+      },
     },
+    knowsAbout: [
+      "Cabot Trail shore excursions",
+      "Fortress of Louisbourg tours",
+      "Sydney Nova Scotia cruise port",
+      "Cape Breton Island touring",
+    ],
   };
 }
 
@@ -62,7 +75,7 @@ export function webPageSchema({
     url: absoluteUrl(path),
     isPartOf: {
       "@type": "WebSite",
-      name: "Halifax Shore Excursions",
+      name: SITE_NAME,
       url: absoluteUrl("/"),
     },
   };

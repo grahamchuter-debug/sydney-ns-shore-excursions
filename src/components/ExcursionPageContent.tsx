@@ -102,7 +102,7 @@ export function ExcursionPageContent({ excursion }: { excursion: Excursion }) {
               href={`/enquire?excursion=${excursion.slug}`}
               className="mt-6 block w-full rounded-full bg-blue-800 py-3 text-center text-sm font-semibold text-white hover:bg-blue-900"
             >
-              Enquire about this excursion
+              Check Cruise-Day Availability
             </Link>
           </div>
 
@@ -120,12 +120,12 @@ export function ExcursionPageContent({ excursion }: { excursion: Excursion }) {
             <p className="mt-2 text-slate-600">
               See our{" "}
               <Link
-                href="/halifax-cruise-port-guide"
+                href="/sydney-nova-scotia-cruise-port-guide"
                 className="text-blue-800 hover:underline"
               >
-                Halifax cruise port guide
+                Sydney Nova Scotia cruise port guide
               </Link>{" "}
-              for terminal locations, walking distances, and local tips.
+              for terminal locations, docking areas, and local tips.
             </p>
           </div>
         </aside>

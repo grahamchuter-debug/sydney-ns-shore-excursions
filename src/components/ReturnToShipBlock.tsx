@@ -29,7 +29,7 @@ export function ReturnToShipBlock({
       </div>
       <p className="mt-3 text-slate-700 leading-relaxed">
         {note ??
-          "Build at least 45–60 minutes between your excursion's stated return and your ship's all-aboard time. Highway traffic to Peggy's Cove or Lunenburg can add unexpected delay."}
+          "Build at least 45–60 minutes between your excursion's stated return and your ship's all-aboard time. Cabot Trail routes involve substantial driving from Sydney, Nova Scotia and can run long in peak season."}
       </p>
       <p className="mt-3 text-sm text-slate-500">
         Organised shore excursions from reputable operators are structured around

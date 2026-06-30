@@ -7,53 +7,41 @@ import { GuideSection } from "@/components/GuideSection";
 import { JsonLd } from "@/components/JsonLd";
 import { NeedHelpCTA } from "@/components/NeedHelpCTA";
 import { PageHero } from "@/components/PageHero";
+import { homeFaqs } from "@/lib/navigation";
 import { breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/site";
 
 const path = "/faq";
 
-const faqs = [
+const additionalFaqs = [
   {
-    question: "What is the must-do excursion in Halifax?",
+    question: "Where is the Sydney Nova Scotia cruise port?",
     answer:
-      "Most first-time visitors choose Peggy's Cove for coastal scenery. Titanic heritage tours are the standout alternative for history-focused guests.",
+      "At the Port of Sydney, Nova Scotia, Canada on Cape Breton Island. Passenger facilities are at the Joan Harriss Cruise Pavilion. Ships may use Main Dock or Liberty Pier. This is not Sydney, Australia.",
   },
   {
-    question: "How far is Peggy's Cove from the cruise terminal?",
+    question: "Do shore excursions run when no cruise ships are in port?",
     answer:
-      "About 45 km — roughly 45–60 minutes by coach each way. Not walkable from the pier.",
+      "Cabot Discovery Tours notes their shore excursions operate only on cruise ship days at the Port of Sydney, Nova Scotia — they are timed for cruise passengers, not general daily departures.",
   },
   {
-    question: "Is Halifax safe for cruise passengers?",
+    question: "What happens if my ship does not dock in Sydney NS?",
     answer:
-      "Halifax is a welcoming port city. Use normal urban awareness downtown; follow guide instructions on coastal rocks at Peggy's Cove.",
+      "Cabot Discovery Tours states guests receive a full refund if the ship does not dock. Cancellation policies differ by operator — verify terms before booking.",
   },
   {
-    question: "What currency do I need?",
+    question: "How do I enquire about Sydney Nova Scotia excursions?",
     answer:
-      "Canadian dollars. Cards widely accepted; small cash useful for tips and market stalls.",
-  },
-  {
-    question: "Can I visit the Bay of Fundy on a cruise day?",
-    answer:
-      "Only on unusually long port calls with tide-aligned tours. Most passengers should choose closer options — see our Bay of Fundy guide.",
-  },
-  {
-    question: "Do I need a visa for Halifax?",
-    answer:
-      "US citizens and many international cruise guests enter under visa-waiver or eTA rules when arriving by ship — verify with your cruise line and Immigration, Refugees and Citizenship Canada for your nationality.",
-  },
-  {
-    question: "How do I enquire about excursions?",
-    answer:
-      "Use our enquiry form with ship name, port date, hours ashore, and interests. We respond with options matched to your schedule.",
+      "Use our enquiry form with ship name, port date, hours ashore, and excursion interests. We help match options to your Sydney, Nova Scotia schedule — we do not operate the tours ourselves.",
   },
 ];
 
+const allFaqs = [...homeFaqs, ...additionalFaqs];
+
 export const metadata: Metadata = pageMetadata({
-  title: "Halifax Shore Excursions FAQ",
+  title: "Sydney Nova Scotia Shore Excursions FAQ — Cape Breton, Canada",
   description:
-    "Frequently asked questions about Halifax shore excursions, cruise port logistics, Peggy's Cove timing, Titanic tours, and return-to-ship planning.",
+    "FAQ for Sydney, Nova Scotia, Canada shore excursions — Sydney vs Australia, Cabot Trail timing, Louisbourg comparison, Joan Harriss Cruise Pavilion meeting points, ship schedule changes, and CAD pricing.",
   path,
 });
 
@@ -63,20 +51,20 @@ export default function FAQPage() {
       <JsonLd
         data={[
           webPageSchema({
-            title: "Halifax Shore Excursions FAQ",
+            title: "Sydney Nova Scotia Shore Excursions FAQ",
             description: metadata.description as string,
             path,
           }),
           breadcrumbSchema([{ name: "Home", href: "/" }, { name: "FAQ" }]),
-          faqSchema(faqs),
+          faqSchema(allFaqs),
         ]}
       />
       <div className="mx-auto max-w-6xl px-4 py-10">
         <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "FAQ" }]} />
         <PageHero
-          eyebrow="Common questions"
-          title="Halifax shore excursions FAQ"
-          subtitle="Port logistics, excursion choices, and return-to-ship planning for Canada & New England cruise passengers."
+          eyebrow="Common questions · Sydney, Nova Scotia, Canada"
+          title="Sydney Nova Scotia shore excursions FAQ — Cape Breton, Canada"
+          subtitle="Port logistics, Cabot Trail vs Louisbourg, meeting points, and return-to-ship planning for cruise passengers in Sydney, Nova Scotia, Canada — not Sydney, Australia."
         />
 
         <div className="mt-10 space-y-10">
@@ -85,29 +73,29 @@ export default function FAQPage() {
           <GuideSection title="Quick links">
             <ul className="list-disc space-y-2 pl-5">
               <li>
-                <Link href="/halifax-cruise-port-guide" className="text-blue-800 underline">
-                  Halifax cruise port guide
+                <Link href="/sydney-nova-scotia-cruise-port-guide" className="text-blue-800 underline">
+                  Sydney Nova Scotia cruise port guide
                 </Link>
               </li>
               <li>
-                <Link href="/best-halifax-shore-excursions" className="text-blue-800 underline">
-                  Best shore excursions
+                <Link href="/cabot-trail-shore-excursion" className="text-blue-800 underline">
+                  Cabot Trail shore excursion
                 </Link>
               </li>
               <li>
-                <Link href="/cruise-planner" className="text-blue-800 underline">
-                  Cruise planner
+                <Link href="/cabot-trail-vs-louisbourg" className="text-blue-800 underline">
+                  Cabot Trail vs Louisbourg
                 </Link>
               </li>
               <li>
                 <Link href="/enquire" className="text-blue-800 underline">
-                  Book or enquire
+                  Check cruise-day availability
                 </Link>
               </li>
             </ul>
           </GuideSection>
 
-          <FAQSection faqs={faqs} title="All questions" />
+          <FAQSection faqs={allFaqs} title="All questions" />
           <NeedHelpCTA />
         </div>
       </div>

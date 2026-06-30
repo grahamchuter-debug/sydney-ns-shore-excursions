@@ -37,553 +37,204 @@ export type Excursion = {
 
 export const excursions: Excursion[] = [
   {
-    slug: "peggys-cove-shore-excursion",
-    path: "/peggys-cove-shore-excursion",
-    title: "Peggy's Cove Shore Excursion from Halifax",
-    shortTitle: "Peggy's Cove",
-    heroImage: "/images/peggys-cove-hero.png",
-    heroImageAlt:
-      "Peggy's Point Lighthouse on granite rocks at Peggy's Cove, Nova Scotia",
+    slug: "cabot-trail-shore-excursion",
+    path: "/cabot-trail-shore-excursion",
+    title: "Cabot Trail Shore Excursion from Sydney Nova Scotia",
+    shortTitle: "Cabot Trail",
     summary:
-      "Nova Scotia's signature lighthouse village on granite headlands — the essential Halifax cruise day trip for coastal scenery and photography.",
-    duration: "4–5 hours (typical organised tour)",
+      "Highland lookouts, coastal cliffs, and Cape Breton National Park scenery on a cruise-timed loop from the Port of Sydney, Nova Scotia — the essential Cape Breton day for scenery seekers.",
+    duration: "Varies with ship schedule (often most of the port day)",
     fitness: "Easy",
     distanceFromTerminal:
-      "Roughly 45 km southwest of Halifax; about 45–60 minutes by coach from the cruise terminal.",
+      "Tours depart Joan Harriss Cruise Pavilion; Cabot Trail segments require substantial highway driving from Sydney, Nova Scotia.",
     transferRequired: true,
     transferNote:
-      "Included on shore excursions. Independent visitors need taxi, rideshare, or shuttle — not walkable from the pier.",
+      "Included on organised shore excursions. Reaching highland lookouts is not walkable from the cruise terminal.",
     bestFor: [
-      "First-time Halifax visitors wanting the iconic photo",
-      "Photographers and coastal scenery lovers",
-      "Passengers with at least five hours ashore",
-    ],
-    returnConfidence: "High",
-    returnNote:
-      "Standard half-day Peggy's Cove tours are built around cruise schedules with comfortable return margins. Allow extra buffer if combining with a city stop.",
-    weatherConsiderations:
-      "Atlantic fog and wind are common — dress in layers and expect damp granite even on clear days. Summer crowds peak mid-day; early departures often mean calmer conditions.",
-    cruiseSnapshot:
-      "Peggy's Cove is the headline Halifax shore excursion for good reason: one efficient tour delivers lighthouse views, fishing-village character, and open-ocean drama within a realistic port-day window.",
-    snapshotFields: {
-      timeInPort: "6–9 hours typical Halifax call",
-      bestFor: "Iconic scenery, photography, first visits",
-      activityLevel: "Easy — uneven granite near lighthouse",
-      familyFriendly: "Good — supervise children on rocks",
-      returnToShip: "High confidence on standard tours",
-      popularTypes: "Coach tours, private drivers, combo city tours",
-    },
-    description: [
-      "Peggy's Cove sits on a wave-battered granite shore where a red-and-white lighthouse has become one of Canada's most recognised images. For cruise passengers, it answers the question every Halifax itinerary invites: what does Atlantic Canada look like beyond the city waterfront?",
-      "Organised tours typically allow 60–90 minutes at the village — time for the lighthouse boardwalk, harbour views, and careful exploration of the smooth rock platforms. Guides stress safety on the wet stone; the best photos often come from designated viewpoints rather than climbing near surge zones.",
-      "Travel time from the Halifax cruise terminal is the main constraint. Highway runs through suburban Halifax before opening to coastal barrens and fishing communities. Peak-season traffic can add minutes each way, which is why pairing Peggy's Cove with a lengthy city tour on a short port day can feel rushed.",
-    ],
-    highlights: [
-      "Peggy's Point Lighthouse on granite headlands",
-      "Classic fishing village and harbour scenes",
-      "Strong photography in golden morning or late-afternoon light",
-      "Fits most standard Canada & New England port days",
-    ],
-    faqs: [
-      {
-        question: "Why is Peggy's Cove the signature Halifax shore excursion?",
-        answer:
-          "It combines an instantly recognisable lighthouse, accessible coastal walking, and authentic Nova Scotia fishing-village atmosphere within a half-day from the cruise terminal — something no downtown-only tour replicates.",
-      },
-      {
-        question: "How crowded does Peggy's Cove get on cruise days?",
-        answer:
-          "Summer cruise season brings heavy visitor numbers between late morning and mid-afternoon. Earlier departures from Halifax often mean fewer people on the rocks and easier parking for coaches.",
-      },
-      {
-        question: "Can I visit Peggy's Cove on a four-hour port call?",
-        answer:
-          "It is tight. Round-trip transfer alone can approach two hours. Most passengers need at least five hours ashore for a relaxed visit with return buffer.",
-      },
-    ],
-    relatedSlugs: [
-      "halifax-coastal-scenery-tour",
-      "halifax-city-tour",
-      "lunenburg-and-mahone-bay-tour",
-    ],
-  },
-  {
-    slug: "titanic-halifax-shore-excursion",
-    path: "/titanic-halifax-shore-excursion",
-    title: "Titanic History Shore Excursion in Halifax",
-    shortTitle: "Titanic History",
-    summary:
-      "Explore Halifax's role as the disaster's maritime response centre — Fairview Lawn Cemetery, Maritime Museum exhibits, and respectful heritage storytelling.",
-    duration: "3–4 hours",
-    fitness: "Easy",
-    distanceFromTerminal:
-      "Fairview Lawn Cemetery is roughly 6 km northwest; Maritime Museum of the Atlantic is on the waterfront, often walkable from downtown berths.",
-    transferRequired: true,
-    transferNote:
-      "Many tours combine cemetery and museum with coach transfers. Waterfront museum access may be on foot from Halifax Seaport depending on where your ship docks.",
-    bestFor: [
-      "History enthusiasts and documentary viewers",
-      "Passengers seeking meaningful, contemplative experiences",
-      "Museum-focused port days with moderate walking",
-    ],
-    returnConfidence: "High",
-    returnNote:
-      "Half-day Titanic-themed tours are among the most schedule-friendly Halifax excursions. Self-guided museum visits from waterfront berths are easy to time.",
-    weatherConsiderations:
-      "Cemetery portions are outdoors — bring rain layers in shoulder season. Museum segments offer shelter on wet days.",
-    cruiseSnapshot:
-      "Halifax is one of the few cruise ports with a direct, documented connection to the RMS Titanic disaster — making this a distinctive alternative to generic city bus tours.",
-    snapshotFields: {
-      timeInPort: "5–8 hours works well",
-      bestFor: "History, memorial sites, museums",
-      activityLevel: "Easy — some standing and walking",
-      familyFriendly: "Teens+ with parental context on tragedy",
-      returnToShip: "High on organised tours",
-      popularTypes: "Guided heritage tours, museum-focused walks",
-    },
-    description: [
-      "When the Titanic sank in April 1912, Halifax became the base for recovery operations. Ships departed from this harbour carrying cable-laying vessels and mortuary staff; many victims were brought here, and more than a hundred are buried at Fairview Lawn Cemetery beneath simple granite markers.",
-      "A thoughtful Titanic shore excursion balances factual storytelling with respect for the dead. Guides explain Halifax's cable-ship heritage, the role of the Mackay-Bennett, and how the city processed an unprecedented maritime tragedy. At Fairview Lawn, visitors learn to read the curved 'Titanic row' and the famous Unknown Child memorial.",
-      "The Maritime Museum of the Atlantic on the Halifax waterfront holds a strong Titanic collection — wooden debris, personal effects, and survivor narratives that ground the disaster in human terms. Combining cemetery and museum in one port day gives cruise passengers the fullest picture without sensationalism.",
-    ],
-    highlights: [
-      "Fairview Lawn Cemetery and Titanic graves",
-      "Maritime Museum of the Atlantic exhibits",
-      "Halifax's cable-ship and recovery history",
-      "Respectful, educational framing for cruise guests",
-    ],
-    faqs: [
-      {
-        question: "Is a Titanic tour appropriate for children?",
-        answer:
-          "Content deals with loss of life. Many families with younger children prefer the maritime museum's broader exhibits; teens and adults typically find guided cemetery visits meaningful with the right preparation.",
-      },
-      {
-        question: "How far is Fairview Lawn from the cruise terminal?",
-        answer:
-          "About 15–20 minutes by road from Halifax Seaport. It is not a comfortable walk with limited port time; tours include transport.",
-      },
-      {
-        question: "Can I visit only the Maritime Museum?",
-        answer:
-          "Yes — from many berths the museum is a waterfront walk or short taxi ride. Allow 90–120 minutes for exhibits plus return-to-ship buffer.",
-      },
-    ],
-    relatedSlugs: [
-      "maritime-museum-and-waterfront-tour",
-      "halifax-city-tour",
-      "halifax-coastal-scenery-tour",
-    ],
-  },
-  {
-    slug: "halifax-city-tour",
-    path: "/halifax-city-tour",
-    title: "Halifax City Highlights Shore Excursion",
-    shortTitle: "City Highlights",
-    heroImage: "/images/halifax-city-tour-hero.png",
-    heroImageAlt:
-      "Aerial view of Halifax harbour with cruise ship docked at the waterfront",
-    summary:
-      "Citadel Hill, Public Gardens, waterfront boardwalk, and downtown heritage — the efficient introduction to Nova Scotia's capital from the cruise pier.",
-    duration: "3–4 hours",
-    fitness: "Easy",
-    distanceFromTerminal:
-      "Halifax Seaport berths sit beside the waterfront; Citadel Hill is roughly 1.5 km uphill. Pier 20–22 may require a short walk or shuttle to the core.",
-    transferRequired: false,
-    transferNote:
-      "Many highlights are walkable from downtown berths. Coach city tours pick up at the terminal and cover hills more comfortably.",
-    bestFor: [
-      "First-time visitors wanting an overview",
-      "Passengers who prefer town atmosphere to long drives",
-      "Shorter port calls and mobility-conscious guests",
-    ],
-    returnConfidence: "High",
-    returnNote:
-      "City tours are timed for reliability. Self-guided waterfront walks are flexible — set a firm turnaround time for Citadel ascents.",
-    weatherConsiderations:
-      "Citadel Hill is exposed to wind. Public Gardens close in winter; peak bloom is late spring through early autumn.",
-    cruiseSnapshot:
-      "Halifax rewards passengers who stay close to the ship — a well-planned city tour covers fortress history, Victorian gardens, and harbour life without the highway time Peggy's Cove requires.",
-    snapshotFields: {
-      timeInPort: "4+ hours for core highlights",
-      bestFor: "City culture, history, easy pacing",
-      activityLevel: "Easy to moderate (Citadel slopes)",
-      familyFriendly: "Excellent",
-      returnToShip: "High — especially near waterfront berths",
-      popularTypes: "Hop-on hop-off, walking tours, coach highlights",
-    },
-    description: [
-      "Halifax grew around one of the world's great natural harbours. A city highlights tour connects the pieces cruise passengers see from the deck — Citadel Hill watching over the waterfront, Victorian streets below, and the working port that still defines the economy.",
-      "Halifax Citadel National Historic Site offers rampart views and interpreter stories of the city's strategic role. The Halifax Public Gardens provide a gentler counterpoint — formal beds, ponds, and shaded paths five minutes from downtown bustle. The waterfront boardwalk links museums, harbour ferries, and local food without needing a coach.",
-      "Where your ship docks matters. Halifax Seaport places you beside the Canadian Museum of Immigration at Pier 21 and the Maritime Museum. Larger ships at Pier 20–22 are still close, but confirm whether your line offers a terminal-to-waterfront shuttle before assuming walkability.",
-    ],
-    highlights: [
-      "Citadel Hill fortress and harbour views",
-      "Halifax Public Gardens",
-      "Waterfront boardwalk and Pier 21 area",
-      "Flexible timing for shorter port days",
-    ],
-    faqs: [
-      {
-        question: "Can I walk to Citadel Hill from the cruise terminal?",
-        answer:
-          "From Seaport berths it is roughly 20–25 minutes uphill on city sidewalks. Many guests prefer a coach or taxi one way and walk downhill back to the ship.",
-      },
-      {
-        question: "Is a city tour enough for a full Halifax day?",
-        answer:
-          "For passengers with under six hours ashore, yes — especially combined with a museum visit. With eight or more hours, consider adding Peggy's Cove or a food-focused tour.",
-      },
-      {
-        question: "What about the hop-on hop-off bus?",
-        answer:
-          "It works well for independent pacing if schedules align with your all-aboard time. Organised tours typically provide more commentary and guaranteed terminal return.",
-      },
-    ],
-    relatedSlugs: [
-      "maritime-museum-and-waterfront-tour",
-      "halifax-brewery-and-food-tour",
-      "peggys-cove-shore-excursion",
-    ],
-  },
-  {
-    slug: "lunenburg-and-mahone-bay-tour",
-    path: "/lunenburg-and-mahone-bay-tour",
-    title: "Lunenburg & Mahone Bay Shore Excursion from Halifax",
-    shortTitle: "Lunenburg & Mahone Bay",
-    summary:
-      "UNESCO Old Town Lunenburg, colourful Mahone Bay churches, and South Shore seafaring heritage — a full-flavoured Nova Scotia day beyond the capital.",
-    duration: "6–7 hours",
-    fitness: "Easy",
-    distanceFromTerminal:
-      "Lunenburg is roughly 100 km southwest; about 1 hour 15 minutes each way from Halifax.",
-    transferRequired: true,
-    transferNote:
-      "Full-day coach tours are standard. Not feasible without organised transport on a port day.",
-    bestFor: [
-      "Passengers with eight or more hours ashore",
-      "UNESCO heritage and architecture enthusiasts",
-      "Photographers drawn to colourful waterfront streets",
+      "First-time Cape Breton visitors wanting iconic scenery",
+      "Photographers and coastal vista lovers",
+      "Passengers with a full port day and comfortable with long drives",
     ],
     returnConfidence: "Moderate",
     returnNote:
-      "This is a full-day format. Works on extended port calls only — build a 60-minute buffer beyond the tour's stated return. Avoid on short turnaround days.",
+      "Reputable operators aim to return passengers about one hour before ship departure and adjust if port times change. Cabot Trail routes involve significant drive time — confirm your all-aboard window before booking.",
     weatherConsiderations:
-      "South Shore fog can reduce views but adds atmosphere in Lunenburg harbour. Coastal wind on open coach routes — layers essential.",
+      "Highland fog and wind can reduce visibility on exposed lookouts. Operators may adjust routes for safety; dress in layers and expect changeable mountain weather.",
     cruiseSnapshot:
-      "Lunenburg delivers the UNESCO waterfront many passengers imagine when they picture Atlantic Canada — but the driving time means it suits longer Halifax port days, not quick stops.",
+      "The Cabot Trail is Cape Breton's headline experience — but from the Sydney, Nova Scotia cruise port you typically see a curated mini route, not the full 300 km loop. Time in port is the deciding factor.",
     snapshotFields: {
-      timeInPort: "8+ hours recommended",
-      bestFor: "Heritage towns, photography, full-day trips",
-      activityLevel: "Easy — cobblestones in Lunenburg",
-      familyFriendly: "Good on longer days",
-      returnToShip: "Moderate — verify tour duration",
-      popularTypes: "Coach day trips, small-group tours",
+      timeInPort: "Full port day strongly recommended",
+      bestFor: "Scenery, photography, first Cape Breton visit",
+      activityLevel: "Easy at stops — long seated driving between",
+      familyFriendly: "Good — supervise children at cliff lookouts",
+      returnToShip: "Moderate — depends on route and port hours",
+      popularTypes: "Shared vans, private SUVs, marketplace coach tours",
     },
     description: [
-      "Old Town Lunenburg is a UNESCO World Heritage Site where British colonial planning meets a working fishing port. Brightly painted buildings line the waterfront; the Bluenose II often graces the harbour when in port. Guides explain shipbuilding, the Grand Banks fishery, and how Lunenburg's grid of streets was laid out in the 1750s.",
-      "Mahone Bay adds a gentler pause — three waterfront churches photographed countless times across the bay's calm waters. Many tours include a lunch stop or free time for local shops and galleries before the return highway to Halifax.",
-      "From the cruise terminal, this is never a spontaneous side trip. Budget roughly two and a half hours on the road plus three to four hours on the ground. Ships with late evening departures suit Lunenburg best; afternoon-only calls should choose Peggy's Cove or city-focused options instead.",
+      "Cape Breton Island's Cabot Trail ranks among the world's great scenic drives — a loop of coastal cliffs, highland barrens, and Acadian villages wrapped around the northern tip of the island. For cruise passengers docking at Sydney, Nova Scotia, it answers the question every Cape Breton itinerary invites: what does this island look like beyond the harbour?",
+      "The practical constraint is distance. Sydney sits on the island's east coast; the most dramatic highland sections require hours of driving each way. That is why shore excursions offer a mini Cabot Trail experience — routing toward Cheticamp or Ingonish with stops at Kelly's Mountain, St. Ann's Bay, and Cape Breton Highlands National Park viewpoints rather than attempting the entire circuit.",
+      "Expect substantial time in the vehicle. Local operators note at least five hours of total drive time on typical mini-trail itineraries. The journey itself is scenic, with planned stops for photos, restrooms, and food — but this is a driving day, not a walking tour.",
     ],
     highlights: [
-      "UNESCO Lunenburg waterfront and fisheries museum area",
-      "Mahone Bay scenic viewpoints",
-      "South Shore seafaring culture",
-      "Distinct from Halifax-only itineraries",
+      "Cape Breton Highlands National Park entrance and lookouts",
+      "Kelly's Mountain and St. Ann's Bay viewpoints",
+      "Coastal and highland scenery tailored to ship schedule",
+      "Pickup and return at Joan Harriss Cruise Pavilion",
     ],
     faqs: [
       {
-        question: "Is Lunenburg realistic on a standard cruise port day?",
+        question: "Is the Cabot Trail worth it from the Sydney Nova Scotia cruise port?",
         answer:
-          "Yes if you have eight or more hours ashore and book a tour designed for cruise timing. Shorter calls should not attempt Lunenburg.",
+          "For first-time visitors who want Cape Breton's signature scenery, yes — provided you have a full port day and accept that you will see highlights, not the entire loop. Passengers with limited mobility or very short calls should consider Baddeck or a Sydney town day instead.",
       },
       {
-        question: "How does Lunenburg compare with Peggy's Cove?",
+        question: "What is the difference between mini and full Cabot Trail tours?",
         answer:
-          "Peggy's Cove is closer and fits half-days. Lunenburg is a fuller heritage-town experience requiring most of your port time.",
+          "The full Cabot Trail is roughly 300 km and needs multiple days. Cruise shore excursions from Sydney, Nova Scotia offer a mini route hitting highland and coastal highlights within your ship's window — typically routing toward Cheticamp or Ingonish with strategic stops.",
       },
       {
-        question: "Are there bathroom and lunch stops?",
+        question: "Shared or private Cabot Trail tour?",
         answer:
-          "Reputable operators build in comfort breaks and often allow free time in Lunenburg for food — confirm when you enquire.",
+          "Shared small-group vans offer value when minimum passenger counts are met (often four guests). Private tours cost more but give families and groups control over pacing and stops. Both formats should be timed around your ship schedule.",
       },
     ],
     relatedSlugs: [
-      "peggys-cove-shore-excursion",
-      "halifax-coastal-scenery-tour",
-      "bay-of-fundy-from-halifax",
+      "fortress-of-louisbourg-shore-excursion",
+      "baddeck-alexander-graham-bell-museum",
     ],
   },
   {
-    slug: "bay-of-fundy-from-halifax",
-    path: "/bay-of-fundy-from-halifax",
-    title: "Bay of Fundy Shore Excursion from Halifax",
-    shortTitle: "Bay of Fundy",
+    slug: "fortress-of-louisbourg-shore-excursion",
+    path: "/fortress-of-louisbourg-shore-excursion",
+    title: "Fortress of Louisbourg Shore Excursion from Sydney Nova Scotia",
+    shortTitle: "Fortress of Louisbourg",
     summary:
-      "World-famous tides and dramatic coastline — understand distance, timing risk, and when this ambitious day trip does or does not work from a cruise ship.",
-    duration: "8–10 hours (if attempted)",
+      "Step into reconstructed 18th-century New France at one of North America's largest living-history sites — the history-focused alternative to a Cabot Trail scenery day.",
+    duration: "Approximately 6 hours on typical operator listings",
     fitness: "Moderate",
     distanceFromTerminal:
-      "Fundy shore viewpoints are 100–200+ km from Halifax depending on destination; often 2+ hours each way.",
+      "Louisbourg is southeast of Sydney; organised tours include road transfer from Joan Harriss Cruise Pavilion.",
     transferRequired: true,
     transferNote:
-      "Only viable as a long organised coach day — independent travel is impractical on a port day.",
+      "Highway transfer required. Not walkable from the cruise terminal.",
     bestFor: [
-      "Extended port days (10+ hours ashore)",
-      "Tide-schedule-aligned small-group tours",
-      "Passengers who accept tight timing risk",
+      "History enthusiasts and heritage travellers",
+      "Passengers who prefer stories and architecture over mountain drives",
+      "Families with older children interested in costumed interpretation",
     ],
-    returnConfidence: "Tight",
+    returnConfidence: "Moderate",
     returnNote:
-      "Most cruise port days are too short for a responsible Fundy visit from Halifax. Treat advertised 'Fundy from Halifax' products with scrutiny — many passengers are better served by coastal tours closer to the city.",
+      "Standard Louisbourg shore tours are built around cruise schedules. Confirm seasonal opening hours and your all-aboard time — fortress exploration involves walking on uneven surfaces.",
     weatherConsiderations:
-      "Fog and rain affect coastal viewpoints. Tide timing matters more than weather — arriving at low tide vs high tide changes the experience entirely.",
+      "Much of the visit is outdoors between historic buildings. Rain gear and sturdy shoes help; some interior exhibits offer shelter.",
     cruiseSnapshot:
-      "The Bay of Fundy is Nova Scotia's natural wonder — but Halifax is not beside it. Honest planning prevents missed ships and disappointing rushed visits.",
+      "Fortress of Louisbourg trades Cabot Trail vistas for immersive colonial history — a strong choice when you have already seen highland scenery elsewhere or prefer museums and storytelling to long scenic drives.",
     snapshotFields: {
-      timeInPort: "10+ hours for any Fundy attempt",
-      bestFor: "Tide enthusiasts on long port days only",
-      activityLevel: "Moderate — walking at shore sites",
-      familyFriendly: "Long coach days challenge younger children",
-      returnToShip: "Tight — high risk on standard calls",
-      popularTypes: "Long coach tours (scrutinise duration)",
+      timeInPort: "6+ hours recommended",
+      bestFor: "History, living history, architecture",
+      activityLevel: "Moderate — cobblestones and walking between buildings",
+      familyFriendly: "Good for school-age children and teens",
+      returnToShip: "Moderate on organised tours",
+      popularTypes: "Coach tours, small-group vans, private drivers",
     },
     description: [
-      "The Bay of Fundy records among the highest tidal ranges on Earth — a natural spectacle that draws visitors to Hopewell Rocks, Burntcoat Head, and fishing harbours that transform between low and high water. The challenge for Halifax cruise passengers is geography: the capital sits on the Atlantic side of Nova Scotia, while the most dramatic Fundy experiences lie hours away by road.",
-      "Some operators market Fundy day trips from Halifax. These can exceed eight hours on the coach before counting embarkation delays, traffic, and tide windows. On a typical six-to-eight-hour port call, the maths rarely works unless your ship overnights or departs late evening.",
-      "We recommend most cruise passengers choose Peggy's Cove, Lunenburg, or coastal scenery tours instead. If your itinerary shows ten or more hours ashore and a tour explicitly aligns tide tables with your all-aboard time, Fundy may be possible — enquire with full ship schedule details and insist on written return guarantees.",
+      "The Fortress of Louisbourg National Historic Site reconstructs an 18th-century French colonial town on the Atlantic edge of Cape Breton. Costumed interpreters, fortified walls, and period buildings bring maritime empire, siege warfare, and daily colonial life into focus — a different Cape Breton story than the Cabot Trail's mountain roads.",
+      "From the Sydney, Nova Scotia cruise port, Louisbourg shore excursions combine highway transfer with several hours at the site. You can explore streets, watch demonstrations, and absorb the scale of what was once one of the most fortified towns in North America. Guides handle the logistics of fitting the visit inside your ship's window.",
+      "Compared with a Cabot Trail day, Louisbourg involves less mountain driving but more walking on historic surfaces. It suits passengers who would rather learn about Atlantic colonial history than chase highland lookouts — especially on itineraries where scenery-heavy days appear at other ports.",
     ],
     highlights: [
-      "Honest distance and timing assessment",
-      "Tide-dependent experience planning",
-      "When to skip Fundy on a port day",
-      "Safer alternatives closer to Halifax",
+      "Reconstructed 18th-century fortress town",
+      "Costumed interpreters and period demonstrations",
+      "Strong alternative when Cabot Trail weather is poor",
+      "Cruise-timed transfers from Sydney NS terminal",
     ],
     faqs: [
       {
-        question: "Can I see the Bay of Fundy on a Halifax cruise day?",
+        question: "Is Louisbourg better than Cabot Trail from Sydney, Nova Scotia?",
         answer:
-          "Only on unusually long port calls with tide-aligned tours. Standard six-to-eight-hour stops are insufficient for a safe, enjoyable Fundy round trip from Halifax.",
+          "Choose Louisbourg for history and living-history immersion; choose Cabot Trail for mountain and coastal scenery. See our comparison page for a side-by-side breakdown.",
       },
       {
-        question: "What is the drive time to Hopewell Rocks from Halifax?",
+        question: "How much walking is involved at Louisbourg?",
         answer:
-          "Often two to two and a half hours each way under ideal conditions — before visitor time and tide waits. That alone exceeds many port windows.",
+          "Expect sustained walking on cobblestones and grass between buildings. Mobility aids and comfortable shoes help. This is more walking than a typical scenic-drive Cabot day.",
       },
       {
-        question: "What should I do instead?",
+        question: "Is Louisbourg open on all cruise dates?",
         answer:
-          "Consider Peggy's Cove, Lunenburg, or our coastal scenery tour for tidal harbour views without the Fundy highway commitment.",
+          "Seasonal hours apply. Confirm fortress opening status and tour availability for your specific sailing date before booking.",
       },
     ],
     relatedSlugs: [
-      "lunenburg-and-mahone-bay-tour",
-      "halifax-coastal-scenery-tour",
-      "peggys-cove-shore-excursion",
+      "cabot-trail-shore-excursion",
+      "baddeck-alexander-graham-bell-museum",
     ],
   },
   {
-    slug: "maritime-museum-and-waterfront-tour",
-    path: "/maritime-museum-and-waterfront-tour",
-    title: "Maritime Museum & Waterfront Shore Excursion",
-    shortTitle: "Maritime Museum",
+    slug: "baddeck-alexander-graham-bell-museum",
+    path: "/baddeck-alexander-graham-bell-museum",
+    title: "Baddeck & Alexander Graham Bell Museum Shore Excursion from Sydney Nova Scotia",
+    shortTitle: "Baddeck & Bell Museum",
     summary:
-      "Maritime Museum of the Atlantic, historic waterfront, harbour views, and Pier 21 — Nova Scotia's seafaring story steps from many cruise berths.",
-    duration: "2.5–4 hours",
+      "Bras d'Or Lakes scenery, Gaelic heritage, and the Alexander Graham Bell National Historic Site — a cultural, scenic day with a more relaxed pace than a full Cabot Trail drive.",
+    duration: "Approximately 5–6 hours on typical operator listings",
     fitness: "Easy",
     distanceFromTerminal:
-      "Maritime Museum sits on Lower Water Street; often 5–15 minutes on foot from Halifax Seaport berths.",
-    transferRequired: false,
-    transferNote:
-      "Walkable from downtown and Seaport berths. Coach tours may include additional waterfront stops and Citadel exterior views.",
-    bestFor: [
-      "Rainy-day and moderate-weather port plans",
-      "Titanic and naval history interests",
-      "Passengers wanting minimal transfer time",
-    ],
-    returnConfidence: "High",
-    returnNote:
-      "Among the easiest Halifax excursions to self-time. Museum visits of 90 minutes plus waterfront strolling fit comfortably on five-hour port calls.",
-    weatherConsiderations:
-      "Museum offers indoor shelter; waterfront segments need rain gear. Harbour fog can enhance atmosphere but limits distant views.",
-    cruiseSnapshot:
-      "When your ship docks near downtown, the waterfront cluster delivers museums, food, and harbour life without highway travel — ideal for shorter port days.",
-    snapshotFields: {
-      timeInPort: "4+ hours sufficient",
-      bestFor: "Museums, harbour walks, flexible pacing",
-      activityLevel: "Easy",
-      familyFriendly: "Excellent",
-      returnToShip: "Very high near Seaport berths",
-      popularTypes: "Walking tours, museum entry, guided waterfront",
-    },
-    description: [
-      "The Maritime Museum of the Atlantic anchors Halifax's waterfront storytelling — Titanic artefacts, Age of Sail ship models, and exhibits on the 1917 Halifax Explosion that reshaped the city. It pairs naturally with a harbour boardwalk stroll past historic properties, tugboats, and seasonal vendors.",
-      "Nearby Pier 21 National Historic Site interprets Canada's ocean immigration story — many cruise guests find family emigration parallels in the exhibits. The Canadian Naval Memorial on the boardwalk honours those who served in the Battle of the Atlantic.",
-      "Guided waterfront tours add context you might miss independently — how the harbour froze trade in winter, where convoys assembled, and which buildings survived the explosion. On wet days, prioritise museum time and shorten outdoor segments without losing the essence of the port.",
-    ],
-    highlights: [
-      "Maritime Museum of the Atlantic collections",
-      "Historic Properties and boardwalk",
-      "Pier 21 and naval memorials nearby",
-      "Minimal transfer from Seaport berths",
-    ],
-    faqs: [
-      {
-        question: "How long should I spend in the Maritime Museum?",
-        answer:
-          "Plan 90 minutes for a focused visit; two hours if you read extensively or include Titanic and Explosion galleries in depth.",
-      },
-      {
-        question: "Is this tour good in the rain?",
-        answer:
-          "Yes — it is one of Halifax's strongest wet-weather options when combined with indoor museum time.",
-      },
-      {
-        question: "Does this overlap with the Titanic tour?",
-        answer:
-          "The museum is central to both. A dedicated Titanic tour adds Fairview Lawn Cemetery; this excursion stays waterfront-focused.",
-      },
-    ],
-    relatedSlugs: [
-      "titanic-halifax-shore-excursion",
-      "halifax-city-tour",
-      "halifax-brewery-and-food-tour",
-    ],
-  },
-  {
-    slug: "halifax-brewery-and-food-tour",
-    path: "/halifax-brewery-and-food-tour",
-    title: "Halifax Brewery & Food Shore Excursion",
-    shortTitle: "Brewery & Food",
-    summary:
-      "Alexander Keith's heritage brewery, local seafood, and craft tastings — taste Nova Scotia's capital without leaving the urban core.",
-    duration: "2.5–3.5 hours",
-    fitness: "Easy",
-    distanceFromTerminal:
-      "Keith's brewery is in downtown Halifax, roughly 10–15 minutes on foot from Seaport berths.",
-    transferRequired: false,
-    transferNote:
-      "Walking tours and food crawls concentrate on the urban peninsula. Coach not required from waterfront berths.",
-    bestFor: [
-      "Food and drink enthusiasts",
-      "Rainy-day urban exploring",
-      "Adults and older teens (brewery age limits apply)",
-    ],
-    returnConfidence: "High",
-    returnNote:
-      "Short duration and central location make return timing straightforward. Allow sobriety margin if tasting — many guests book morning tours.",
-    weatherConsiderations:
-      "Indoor brewery segments suit all weather. Outdoor market stops may be shortened in heavy rain.",
-    cruiseSnapshot:
-      "Halifax punches above its weight for Atlantic Canadian cuisine — a food-focused half-day keeps you near the ship while sampling the city's social heart.",
-    snapshotFields: {
-      timeInPort: "4+ hours",
-      bestFor: "Culinary travellers, brewery history",
-      activityLevel: "Easy — urban walking between stops",
-      familyFriendly: "Food yes; brewery tours age-restricted",
-      returnToShip: "High",
-      popularTypes: "Brewery tours, food walks, market visits",
-    },
-    description: [
-      "Halifax dining revolves around the Atlantic — lobster rolls, fish and chips, and seasonal oysters appear on menus from the waterfront to north-end breweries. Guided food tours sequence tastings so you sample widely without overcommitting at one stop.",
-      "Alexander Keith's Nova Scotia Brewery offers a theatrical heritage tour through 19th-century vaults with live interpretation and tastings for guests of legal drinking age. It is one of Canada's oldest commercial breweries and a downtown landmark within walking distance of many cruise berths.",
-      "Farmers' markets — notably the Halifax Seaport Market near some cruise terminals — add local cheese, berries, and baked goods on market days. Combining market browsing with a brewery or waterfront lunch makes efficient use of short port calls.",
-    ],
-    highlights: [
-      "Alexander Keith's heritage brewery experience",
-      "Local seafood and Atlantic Canadian flavours",
-      "Seaport Market when open on your port day",
-      "Compact urban routing near the waterfront",
-    ],
-    faqs: [
-      {
-        question: "Are brewery tours suitable for non-drinkers?",
-        answer:
-          "Heritage tours focus on history and architecture; ask operators about non-alcoholic options. Food-only walks are available.",
-      },
-      {
-        question: "What is the legal drinking age in Nova Scotia?",
-        answer:
-          "19 years. Bring photo ID for brewery tastings.",
-      },
-      {
-        question: "Can I combine this with Peggy's Cove?",
-        answer:
-          "Only on long port days. Most guests choose either an out-of-town scenic tour or an urban food day — not both.",
-      },
-    ],
-    relatedSlugs: [
-      "halifax-city-tour",
-      "maritime-museum-and-waterfront-tour",
-      "peggys-cove-shore-excursion",
-    ],
-  },
-  {
-    slug: "halifax-coastal-scenery-tour",
-    path: "/halifax-coastal-scenery-tour",
-    title: "Halifax Coastal Scenery Shore Excursion",
-    shortTitle: "Coastal Scenery",
-    summary:
-      "Chebucto Head, Duncan's Cove, and Atlantic viewpoints — dramatic shoreline without committing to a full Peggy's Cove or Fundy day.",
-    duration: "3.5–5 hours",
-    fitness: "Easy",
-    distanceFromTerminal:
-      "Coastal lookouts lie 15–30 km from downtown; 20–45 minutes by road depending on route.",
+      "Baddeck lies west of Sydney across Cape Breton; tours include road transfer from the cruise pavilion.",
     transferRequired: true,
     transferNote:
-      "Coach or small-group van tours. Some routes pass near Peggy's Cove without the full village stop.",
+      "Organised tours include transport. The Bell Museum and Baddeck waterfront are not reachable on foot from the pier.",
     bestFor: [
-      "Photographers wanting varied coastal angles",
-      "Passengers who have already seen Peggy's Cove",
-      "Nature lovers preferring lighter crowds",
+      "Culture and museum lovers",
+      "Passengers wanting Bras d'Or Lakes scenery without the longest highland loop",
+      "Travellers interested in Scottish Gaelic heritage on Cape Breton",
     ],
     returnConfidence: "High",
     returnNote:
-      "Shorter driving distances than Lunenburg or Fundy make coastal loops reliable on standard port days.",
+      "Baddeck-area tours typically involve less extreme driving than full Cabot Trail loops, making return timing more comfortable on standard port days. Operators still aim for a buffer before all-aboard.",
     weatherConsiderations:
-      "Exposed headlands are windy. Fog can lift suddenly — flexible guides adjust routes to where visibility is best.",
+      "Mix of museum time indoors and scenic stops outdoors. A practical choice when highland fog threatens Cabot Trail visibility.",
     cruiseSnapshot:
-      "Not every coastal tour needs to end at Peggy's Cove. Halifax's nearby headlands deliver open-ocean views with less congestion when routes are planned well.",
+      "Baddeck combines Canada's largest inland sea, inventor heritage at the Bell Museum, and Gaelic cultural stops — ideal when you want Cape Breton character without committing to the longest scenic drive of the cruise call.",
     snapshotFields: {
-      timeInPort: "5–7 hours",
-      bestFor: "Scenery, photography, lighter crowds",
-      activityLevel: "Easy — short walks at lookouts",
-      familyFriendly: "Good — hold children near cliff edges",
-      returnToShip: "High",
-      popularTypes: "Scenic drives, small-group vans",
+      timeInPort: "5–8 hours works well",
+      bestFor: "Culture, museums, Bras d'Or scenery",
+      activityLevel: "Easy to moderate",
+      familyFriendly: "Excellent — museum exhibits engage many ages",
+      returnToShip: "High on standard tours",
+      popularTypes: "Small-group vans, private tours, cultural routes",
     },
     description: [
-      "Halifax Harbour opens to the Atlantic through channels guarded by rocky headlands. Coastal scenery tours trace the Chebucto Peninsula — stopping at lookouts where surf meets granite and fishermen work coves invisible from the downtown boardwalk.",
-      "Duncan's Cove and nearby trails offer boardwalk sections with dramatic cliff views when conditions allow. Guides explain how glaciation shaped the shoreline and why lighthouses dot every promontory. Some itineraries include a brief Peggy's Cove photo stop; others deliberately route alternate viewpoints for passengers seeking quieter angles.",
-      "Compared with Fundy day trips, coastal loops stay within sensible driving range of the cruise terminal. They suit passengers who want nature photography without the full Lunenburg commitment or the crowds at Peggy's Point peak hours.",
+      "Baddeck sits on the shores of the Bras d'Or Lakes — a vast inland sea at the heart of Cape Breton Island. The village is closely linked to Alexander Graham Bell, who spent many summers here; the national historic site dedicated to his work is among the most popular museum stops on Sydney-based shore excursions.",
+      "Tours from Sydney Nova Scotia cruise port often combine Baddeck with Gaelic heritage sites such as the Gaelic College or Highland Village, depending on operator and season. Photo stops along the lakeshore break up transfer time with softer scenery than exposed highland cliffs.",
+      "This route suits passengers who find a full Cabot Trail day too driving-heavy but still want more than a harbour walk. It balances culture, landscape, and a gentler pace — a strong middle ground on busy Canada & New England itineraries.",
     ],
     highlights: [
-      "Atlantic headland lookouts near Halifax",
-      "Flexible routing for weather and light",
-      "Less crowded than peak Peggy's Cove hours",
-      "Reliable timing on standard port days",
+      "Alexander Graham Bell National Historic Site",
+      "Bras d'Or Lakes viewpoints and village character",
+      "Gaelic heritage stops on many itineraries",
+      "More relaxed pacing than a mini Cabot Trail loop",
     ],
     faqs: [
       {
-        question: "How is this different from a Peggy's Cove tour?",
+        question: "Is Baddeck a good alternative to the Cabot Trail?",
         answer:
-          "Peggy's Cove centres on the famous lighthouse village. Coastal scenery tours explore multiple viewpoints and may include or skip Peggy's depending on the product.",
+          "Yes, especially if you prefer museums and lakeshore scenery over mountain lookouts, or if highland weather is poor. It involves driving but typically less than a Cabot Trail-focused day.",
       },
       {
-        question: "Is cliff walking safe?",
+        question: "How long should I allow at the Bell Museum?",
         answer:
-          "Stay on marked paths and follow guide instructions. Wet granite and unexpected waves are hazards at any Nova Scotia shore.",
+          "Most organised tours allocate enough time for the main exhibits. Independent visitors often spend 60–90 minutes; shore excursions bundle museum time with other stops.",
       },
       {
-        question: "Will I see wildlife?",
+        question: "Can this tour work on a shorter port call?",
         answer:
-          "Seabirds are common; whale sightings are occasional and never guaranteed on short coastal drives.",
+          "It is more forgiving than Cabot Trail routes, but you still need several hours ashore once transfer time is counted. Very short calls are better suited to Sydney waterfront exploring.",
       },
     ],
     relatedSlugs: [
-      "peggys-cove-shore-excursion",
-      "lunenburg-and-mahone-bay-tour",
-      "halifax-city-tour",
+      "cabot-trail-shore-excursion",
+      "fortress-of-louisbourg-shore-excursion",
     ],
   },
 ];
@@ -605,14 +256,12 @@ export function getRelatedExcursions(slug: string): Excursion[] {
 }
 
 export const staticGuidePaths = [
-  "/halifax-cruise-port-guide",
-  "/best-halifax-shore-excursions",
-  "/things-to-do-in-halifax-from-a-cruise-ship",
-  "/halifax-vs-sydney-nova-scotia",
-  "/halifax-cruise-ship-schedule",
-  "/best-time-to-visit-halifax",
-  "/faq",
-  "/cruise-planner",
-  "/enquire",
   "/excursions",
+  "/sydney-nova-scotia-cruise-port-guide",
+  "/things-to-do-in-sydney-nova-scotia-from-cruise-port",
+  "/cabot-trail-vs-louisbourg",
+  "/private-shore-excursions",
+  "/shared-small-group-tours",
+  "/faq",
+  "/enquire",
 ];

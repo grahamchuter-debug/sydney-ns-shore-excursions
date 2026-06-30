@@ -19,8 +19,9 @@ function EnquiryFormInner() {
       <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-8 text-center">
         <h2 className="text-xl font-semibold text-emerald-900">Enquiry received</h2>
         <p className="mt-2 text-emerald-800">
-          Thank you — we&apos;ll respond with Halifax excursion options matched to
-          your ship schedule. Connect your preferred email handler in production.
+          Thank you — we&apos;ll respond with Sydney Nova Scotia excursion options
+          matched to your ship schedule. Connect your preferred email handler in
+          production.
         </p>
       </div>
     );
@@ -59,7 +60,7 @@ function EnquiryFormInner() {
           />
         </label>
         <label className="block">
-          <span className="text-sm font-medium text-slate-700">Port date</span>
+          <span className="text-sm font-medium text-slate-700">Port date (Sydney NS)</span>
           <input
             type="date"
             name="portDate"
@@ -95,6 +96,9 @@ function EnquiryFormInner() {
                 {e.shortTitle}
               </option>
             ))}
+            <option value="private">Private tour</option>
+            <option value="shared">Shared small group</option>
+            <option value="port-walk">Sydney waterfront / walking day</option>
           </select>
         </label>
       </div>
@@ -104,7 +108,7 @@ function EnquiryFormInner() {
           name="message"
           rows={4}
           className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2"
-          placeholder="Group size, mobility needs, all-aboard time, berth if known…"
+          placeholder="Group size, mobility needs, all-aboard time, dock if known (Main Dock / Liberty Pier)…"
         />
       </label>
       <button

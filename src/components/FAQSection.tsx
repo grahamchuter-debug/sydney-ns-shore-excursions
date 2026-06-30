@@ -7,8 +7,10 @@ export function FAQSection({
 }) {
   return (
     <section>
-      <h2 className="text-xl font-semibold text-slate-900">{title}</h2>
-      <div className="mt-4 space-y-3">
+      {title ? (
+        <h2 className="text-xl font-semibold text-slate-900">{title}</h2>
+      ) : null}
+      <div className={title ? "mt-4 space-y-3" : "space-y-3"}>
         {faqs.map((faq) => (
           <details
             key={faq.question}

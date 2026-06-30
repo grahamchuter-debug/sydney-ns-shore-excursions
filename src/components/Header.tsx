@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { SITE_NAME } from "@/lib/site";
+import { GEO_SHORT, SITE_NAME, SITE_NAME_SHORT } from "@/lib/site";
 import { mainNav } from "@/lib/navigation";
 
 export function Header() {
@@ -8,10 +8,10 @@ export function Header() {
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-4">
         <Link href="/" className="group">
           <span className="block text-lg font-bold tracking-tight text-slate-900 group-hover:text-blue-800">
-            {SITE_NAME}
+            {SITE_NAME_SHORT}
           </span>
           <span className="block text-xs text-slate-500">
-            Halifax, Nova Scotia · Canada &amp; New England
+            {GEO_SHORT} · Cape Breton Island, Canada · Not Australia
           </span>
         </Link>
         <nav className="hidden items-center gap-5 text-sm font-medium text-slate-700 md:flex">

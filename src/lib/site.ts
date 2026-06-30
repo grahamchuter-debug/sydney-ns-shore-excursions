@@ -1,14 +1,23 @@
-export const SITE_NAME = "Halifax Shore Excursions";
-export const SITE_URL = "https://halifaxshoreexcursions.com";
+export const SITE_NAME = "Sydney Nova Scotia Shore Excursions";
+export const SITE_NAME_SHORT = "Sydney NS Shore Excursions";
+export const SITE_URL = "https://sydneynsshoreexcursions.com";
+export const GEO_LABEL = "Sydney, Nova Scotia, Canada";
+export const GEO_SHORT = "Sydney, Nova Scotia";
+export const GEO_DISAMBIGUATION =
+  "This is Sydney on Cape Breton Island, Nova Scotia, Canada — not Sydney, New South Wales, Australia.";
 export const SITE_DESCRIPTION =
-  "Independent shore excursion guides for cruise passengers visiting Halifax, Nova Scotia — Peggy's Cove, Titanic heritage, maritime museums, Lunenburg, and Canada & New England port planning.";
+  "Independent cruise decision guide for Sydney, Nova Scotia, Canada — compare Cabot Trail, Fortress of Louisbourg, Baddeck, and Cape Breton shore excursions from the Joan Harriss Cruise Pavilion. Not Sydney, Australia.";
 
 export function absoluteUrl(path: string): string {
   return `${SITE_URL}${path.startsWith("/") ? path : `/${path}`}`;
 }
 
+/** Ensures page titles carry Nova Scotia / Canada context for search and users. */
 export function pageTitle(title: string): string {
-  return title;
+  if (/nova scotia|, canada|cape breton/i.test(title)) {
+    return title;
+  }
+  return `${title} — Sydney, Nova Scotia, Canada`;
 }
 
 export function pageMetadata({
@@ -20,13 +29,14 @@ export function pageMetadata({
   description: string;
   path: string;
 }) {
+  const resolvedTitle = pageTitle(title);
   const url = absoluteUrl(path);
   return {
-    title: pageTitle(title),
+    title: resolvedTitle,
     description,
     alternates: { canonical: url },
     openGraph: {
-      title: pageTitle(title),
+      title: resolvedTitle,
       description,
       url,
       type: "website" as const,
@@ -35,7 +45,7 @@ export function pageMetadata({
     },
     twitter: {
       card: "summary_large_image" as const,
-      title: pageTitle(title),
+      title: resolvedTitle,
       description,
     },
   };

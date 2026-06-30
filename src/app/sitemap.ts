@@ -12,6 +12,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${SITE_URL}${path}`,
     lastModified: now,
     changeFrequency: "weekly" as const,
-    priority: path === "" ? 1 : path.startsWith("/peggys") || path.includes("port-guide") ? 0.9 : 0.8,
+    priority: path === ""
+      ? 1
+      : path.includes("cabot-trail") || path.includes("port-guide")
+        ? 0.9
+        : 0.8,
   }));
 }

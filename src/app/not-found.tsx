@@ -5,7 +5,7 @@ export default function NotFound() {
     <div className="mx-auto max-w-6xl px-4 py-20 text-center">
       <h1 className="text-4xl font-bold text-slate-900">Page not found</h1>
       <p className="mt-4 text-slate-600">
-        This page does not exist on Halifax Shore Excursions.
+        This page does not exist on Sydney Nova Scotia Shore Excursions (Cape Breton, Canada).
       </p>
       <div className="mt-8 flex flex-wrap justify-center gap-4">
         <Link
