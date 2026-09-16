@@ -39,18 +39,20 @@ const faqs = [
   },
 ];
 
+const portGuideTitle = "Sydney Nova Scotia Cruise Port Guide — Cape Breton";
+const portGuideDescription =
+  "Sydney Nova Scotia cruise port guide — Joan Harriss Cruise Pavilion, Main Dock and Liberty Pier, walkable waterfront, and Cape Breton shore excursion timing from the Port of Sydney. Not Sydney, Australia.";
+
 export const metadata: Metadata = {
   ...pageMetadata({
-    title: "Sydney Nova Scotia Cruise Port Guide — Cape Breton, Canada",
-    description:
-      "Complete guide to the Sydney, Nova Scotia, Canada cruise port — Joan Harriss Cruise Pavilion, Main Dock and Liberty Pier, walkable areas, excursion timing, and Cape Breton shore tour planning. Not Sydney, Australia.",
+    title: portGuideTitle,
+    description: portGuideDescription,
     path,
   }),
   openGraph: {
     ...pageMetadata({
-      title: "Sydney Nova Scotia Cruise Port Guide — Cape Breton, Canada",
-      description:
-        "Complete guide to the Sydney, Nova Scotia, Canada cruise port — Joan Harriss Cruise Pavilion, Main Dock and Liberty Pier, walkable areas, excursion timing, and Cape Breton shore tour planning. Not Sydney, Australia.",
+      title: portGuideTitle,
+      description: portGuideDescription,
       path,
     }).openGraph,
     images: [{ url: absoluteUrl(cruisePort.src), alt: cruisePort.alt }],

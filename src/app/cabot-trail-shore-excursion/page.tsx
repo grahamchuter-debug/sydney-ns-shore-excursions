@@ -9,9 +9,9 @@ const slug = "cabot-trail-shore-excursion";
 const excursion = getExcursion(slug)!;
 
 export const metadata: Metadata = pageMetadata({
-  title: "Cabot Trail Shore Excursion — Sydney Nova Scotia, Canada",
+  title: "Cabot Trail Shore Excursion from Sydney NS Cruise Port — Cape Breton",
   description:
-    "Decision guide to Cabot Trail shore excursions from Sydney, Nova Scotia, Canada — mini vs full trail, shared vs private tours, operator notes, and return-to-ship planning on Cape Breton Island. Not Sydney, Australia.",
+    "Cabot Trail shore excursion from the Sydney, Nova Scotia cruise port — Cape Breton Highlands lookouts, mini vs full trail timing, and return-to-ship planning. Not Sydney, Australia.",
   path: excursion.path,
 });
 

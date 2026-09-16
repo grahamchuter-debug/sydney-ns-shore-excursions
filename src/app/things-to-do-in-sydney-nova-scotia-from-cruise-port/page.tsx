@@ -32,9 +32,9 @@ const faqs = [
 ];
 
 export const metadata: Metadata = pageMetadata({
-  title: "Things To Do in Sydney Nova Scotia From the Cruise Port — Canada",
+  title: "Things to Do in Sydney Nova Scotia from the Cruise Port — Walkable Port Day",
   description:
-    "Decision guide to walkable Sydney, Nova Scotia, Canada activities from the cruise port — Big Fiddle, waterfront, low-mobility options, and when to book Cabot Trail or Louisbourg instead. Not Sydney, Australia.",
+    "Things to do in Sydney, Nova Scotia from the cruise port — walkable waterfront, Big Fiddle, short port-day plans, and when Cabot Trail or Louisbourg needs a booked tour. Not Sydney, Australia.",
   path,
 });
 

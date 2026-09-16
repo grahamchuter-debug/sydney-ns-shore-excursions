@@ -5,14 +5,14 @@ import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
 import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
 import { siteImages } from "@/lib/images";
-import { pageMetadata } from "@/lib/site";
+import { CONTACT_EMAIL, pageMetadata } from "@/lib/site";
 
 const path = "/enquire";
 
 export const metadata: Metadata = pageMetadata({
   title: "Enquire About Sydney Nova Scotia Shore Excursions — Canada",
   description:
-    "Enquire about shore excursions from Sydney, Nova Scotia, Canada — share your ship, port date, and interests for Cabot Trail, Louisbourg, Baddeck, private, or shared Cape Breton tours.",
+    "Enquiry only — email hello@sydneynsshoreexcursions.com about Cabot Trail, Louisbourg, or Baddeck options from Sydney, Nova Scotia. No online checkout or instant booking.",
   path,
 });
 
@@ -37,12 +37,25 @@ export default function EnquirePage() {
           items={[{ name: "Home", href: "/" }, { name: "Enquire" }]}
         />
         <PageHero
-          eyebrow="Enquiry only · no live checkout"
+          eyebrow="Enquiry only · no checkout"
           title="Enquire about Sydney Nova Scotia shore excursions"
-          subtitle="Tell us your ship schedule and interests — we help you choose the right Cape Breton excursion from Sydney, Nova Scotia, Canada. We do not operate tours directly."
+          subtitle="No online checkout — email us with your ship schedule and Cape Breton interests. We help you choose options from Sydney, Nova Scotia; we do not operate tours or confirm bookings on this site."
           imageSrc={siteImages.cruisePort.src}
           imageAlt={siteImages.cruisePort.alt}
         />
+
+        <div className="mt-6 rounded-xl border border-slate-200 bg-white p-5 sm:p-6">
+          <p className="text-sm text-slate-700">
+            Prefer to email directly?{" "}
+            <a
+              href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Sydney Nova Scotia shore excursion enquiry")}`}
+              className="font-semibold text-blue-800 hover:underline"
+            >
+              {CONTACT_EMAIL}
+            </a>
+          </p>
+        </div>
+
         <div className="mx-auto mt-10 max-w-2xl">
           <p className="mb-6 text-sm text-slate-600">
             Include your cruise line, port date, hours ashore, and whether your ship

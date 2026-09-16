@@ -85,9 +85,9 @@ const comparisonRows = [
 ];
 
 export const metadata: Metadata = pageMetadata({
-  title: "Cabot Trail vs Fortress of Louisbourg — Sydney Nova Scotia Cruise Port",
+  title: "Cabot Trail vs Louisbourg — Which Suits Your Cape Breton Cruise Day?",
   description:
-    "Compare Cabot Trail and Fortress of Louisbourg shore excursions from Sydney, Nova Scotia, Canada — scenery vs history, travel time, walking level, and which suits your Cape Breton cruise port day. Not Sydney, Australia.",
+    "Cabot Trail vs Fortress of Louisbourg from Sydney, Nova Scotia — scenery vs living history, drive time, walking level, and which Cape Breton shore excursion fits your cruise day. Not Sydney, Australia.",
   path,
 });
 

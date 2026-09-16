@@ -1,4 +1,4 @@
-import { GEO_DISAMBIGUATION, GEO_LABEL, SITE_NAME, absoluteUrl } from "./site";
+import { GEO_DISAMBIGUATION, GEO_LABEL, SITE_NAME, absoluteUrl, CONTACT_EMAIL } from "./site";
 
 export type BreadcrumbItem = { name: string; href?: string };
 
@@ -36,6 +36,13 @@ export function travelAgencySchema() {
     "@type": ["TravelAgency", "LocalBusiness"],
     name: SITE_NAME,
     url: absoluteUrl("/"),
+    email: CONTACT_EMAIL,
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "customer service",
+      email: CONTACT_EMAIL,
+      url: absoluteUrl("/enquire/"),
+    },
     description:
       "Independent cruise excursion decision guide for passengers visiting Sydney, Nova Scotia, Canada — Cape Breton Island. Not Sydney, Australia.",
     disambiguatingDescription: GEO_DISAMBIGUATION,
