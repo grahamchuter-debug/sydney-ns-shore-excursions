@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "deploy": "npm run build && wrangler deploy",
+    "deploy": "npm run build && wrangler deploy -c wrangler.jsonc",
     "pages:deploy": "npm run build && wrangler pages deploy out --project-name=sydney-ns-shore-excursions"
   },
   "dependencies": {
