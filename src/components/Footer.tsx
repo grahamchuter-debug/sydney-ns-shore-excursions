@@ -80,7 +80,7 @@ export function Footer() {
           </ul>
         </div>
       </div>
-<div className="border-t border-slate-800">
+      <div className="border-t border-slate-800">
         <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-6 text-xs text-slate-500 sm:flex-row sm:justify-between">
           <p>
             © {new Date().getFullYear()} {SITE_NAME}. Cape Breton, Nova Scotia,
